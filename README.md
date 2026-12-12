@@ -61,7 +61,7 @@ My approach is deliberately practical:
   ---
 
 ## 📫 Let's Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/winnie-wacera/))  
+- 💼 [LinkedIn](https://www.linkedin.com/in/winnie-wacera/)
 - 🌐 [Portfolio (coming soon)]  
 - 📧 Email: winniebanice@outlook.com
 
