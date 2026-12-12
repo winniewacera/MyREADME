@@ -5,7 +5,7 @@
 My background is in finance, management reporting, financial analysis, budgeting, forecasting, reconciliations and performance management, with a growing focus on how technology can transform the way organisations plan, analyse and manage performance.
 
 ## 🚀 What I Do
-- 📊 Create dynamic **management reports** and **financial dashboards** that support executive decision-making
+- 📊 Create dynamic **management reports** , conduct **variance analysis** and create **financial dashboards** that support executive decision-making
 - 🛠️ Build tools that bridge the gap between **finance** and **technology**, simplifying complexity at -->@Enchepata
 - My long-term focus is: Finance → Financial Planning & Analytics → EPM Solutions → EPM Consulting → EPM Solutions Architecture
 
@@ -35,8 +35,7 @@ Systems Thinking
 Process Improvement 
 Automation
 
-- ## 🔧 Projects I'm Working On
-- 📈 **Loan Readiness & Repayment Tracker** – A tool for tracking loan performance and credit rating    
+- ## 🔧 Projects I'm Working On  
 - 📊 **Financial Dashboard Templates** – Automating reports using Excel and Power BI - SME Cashflows, Business purchases etc  
 - 🌐 **Personal Websites** - Working on different Personal Websites to polish my frontend skills- checkout enchepata.netlify.app
 - 📊 **Finance Performance Dashboard** - Using Power BI | Management Reporting
@@ -46,41 +45,23 @@ Automation
 I'm currently developing deeper capability in:
 Enterprise Performance Management
 Financial planning systems
-Anaplan
-FP&A transformation
-Planning model design
-EPM implementation methodology
+EPM Application Development
 Data and system integration
-Financial modelling
 Solution architecture
-Finance process transformation
 
 My approach is deliberately practical:
 
 **Learn → Build → Test → Document → Explain**
 
-🎓  How I Use This Space
-This repository is my practical learning and portfolio space.
-
-Rather than simply collecting certificates, I use projects to demonstrate that I can:
-
-- Understand a finance problem
-- Translate it into business requirements
-- Analyse the underlying data
-- Design a solution
-- Build a working model or analytical output
-- Document the approach
-- Explain the business value
-
 ## 🌟 Career Goals
 
 - 🧪 I want to help organisations design better ways to plan, manage performance and make financial decisions 
-- 🌍Be a speaker and ultimately lead international conferences on EPM Solution Architecture 
+- 🌍Be a speaker and ultimately lead international conferences on EPM Applications Development & Solution Architecture 
 
   ---
 
 ## 📫 Let's Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/winnie-kiratu/)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/winnie-wacera/))  
 - 🌐 [Portfolio (coming soon)]  
 - 📧 Email: winniebanice@outlook.com
 
